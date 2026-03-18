@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #6f7f5b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #e7ecd9;
+}
+
+.hero h2 {
+    font-size: 36px;
+}
+
+.contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+.texto {
+    max-width: 500px;
+}
+
+.texto h3 {
+    margin-top: 20px;
+}
+
+.imagen img {
+    width: 300px;
+    border-radius: 20px;
+}
+
+.footer{
+    background:#374426;
+    color:#dfddd1;
+    padding:60px 60px 30px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.col{
+    max-width: 200px;
+}
+
+.col h3{
+    color:#9fb878;
+    margin-bottom: 10px;
+}
+
+.col h4{
+    color: #9fb878;
+    margin-bottom: 10px;
+}
+
+.col a{
+    display: block;
+    text-decoration:none;
+    color:#dfddd1;
+    font-size:14px;
+    margin-bottom: 6px;
+    opacity: 0.7;
+    transition:0.3s;
+}
+
+.col a:hover{
+    opacity: 1;
+    transform: translateX(5px);
+}
+
+.input-box{
+    display:flex;
+    margin-top: 10px;
+}
+
+.input-box input{
+    flex:1;
+    padding:10px 15px;
+    border: 1px solid rgba(159, 184, 120, 0.6);
+    background: transparent;
+    outline:none;
+    background: rgba(36, 35, 35, 0.3);
+    background-filter: blur(5px);
+    color: #374426;
+}
+
+.input-box button{
+    background:#799851;
+    border:none;
+    color:white;
+    padding:10px 15px;
+    cursor:pointer;
+    transition:0.3s;
+    border-radius: 20px;
+    margin-left: 5px;
+}
+
+.input-box button:hover{
+    background:#a0b186;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255, 255, 255, 0.2);
+    margin-top:40px;
+    padding-top:20px;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    flex-wrap: wrap;  
+}
+
+.footer-bottom p{
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.social{
+    display: flex;
+    gap: 12px;
+}
+
+.social img{
+    width: 42px;
+    height: 42px;
+    padding: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social img:hover{
+    opacity: 1;
+    transform: translateY(-5px) scale(1.1);
+}
+
+@media (max-width: 600px){
+    .footer-bottom{
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}

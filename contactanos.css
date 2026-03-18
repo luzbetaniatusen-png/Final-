@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #6f7f5b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.mapa {
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.mapa iframe {
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+    border: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #e7ecd9;
+}
+
+.contacto {
+    background-color: #e7ecd9; 
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.info {
+    max-width: 300px;
+}
+
+.formulario {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.formulario input,
+.formulario textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.formulario button {
+    background-color: #6f7f5b;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #556447;
+}
+
+footer {
+    background-color: #6f7f5b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}

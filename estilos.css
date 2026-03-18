@@ -1,0 +1,277 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    font-family: 'Playfair Display', serif;
+    background: #dfddd1;
+    color: #374426;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(71, 98, 42, 0.8);
+    backdrop-filter: blur(10px);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1{
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #dfddd1;
+    text-shadow: 0 2px 8px rgba(0,0,0, 0.15);
+}
+
+
+nav a{
+    margin-left: 25px;
+    text-decoration: none;
+    color: white;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a::after{
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #9fb878;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after{
+    width: 100%;
+}
+
+
+.navigation{
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.navigation label{
+    width: 12px;
+    height: 12px;
+    background: white;
+    opacity: 0.5;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.navigation label:hover{
+    opacity: 1;
+}
+
+
+input[type="radio"]{
+    display: none;
+}
+
+.hero{
+    text-align: center;
+    padding: 140px 20px;
+    background: linear-gradient(180deg, #dfddd1, #9fb878);
+}
+
+.hero h1{
+   margin-top: 0;
+}
+
+.hero h2{
+    font-size: 3rem;
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    opacity: 0.9;
+    font-size: 1.2rem;
+}
+
+.hero button{
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #47622a;
+    color: #f0f5ec;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero button:hover{
+    background: #374426;
+    transform: translateY(-3px);
+}
+
+.productos{
+    padding: 80px 60px;
+}
+
+.productos h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card{
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0, 0.05);
+}
+
+.card img{
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0, 0.08);
+}
+
+.footer{
+    background:#374426;
+    color:#dfddd1;
+    padding:60px 60px 30px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.col{
+    max-width: 200px;
+}
+
+.col h3{
+    color:#9fb878;
+    margin-bottom: 10px;
+}
+
+.col h4{
+    color: #9fb878;
+    margin-bottom: 10px;
+}
+
+.col a{
+    display: block;
+    text-decoration:none;
+    color:#dfddd1;
+    font-size:14px;
+    margin-bottom: 6px;
+    opacity: 0.7;
+    transition:0.3s;
+}
+
+.col a:hover{
+    opacity: 1;
+    transform: translateX(5px);
+}
+
+.input-box{
+    display:flex;
+    margin-top: 10px;
+}
+
+.input-box input{
+    flex:1;
+    padding:10px 15px;
+    border: 1px solid rgba(159, 184, 120, 0.6);
+    background: transparent;
+    outline:none;
+    background: rgba(36, 35, 35, 0.3);
+    background-filter: blur(5px);
+    color: #374426;
+}
+
+.input-box button{
+    background:#799851;
+    border:none;
+    color:white;
+    padding:10px 15px;
+    cursor:pointer;
+    transition:0.3s;
+    border-radius: 20px;
+    margin-left: 5px;
+}
+
+.input-box button:hover{
+    background:#a0b186;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255, 255, 255, 0.2);
+    margin-top:40px;
+    padding-top:20px;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    flex-wrap: wrap;  
+}
+
+.footer-bottom p{
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.social{
+    display: flex;
+    gap: 12px;
+}
+
+.social img{
+    width: 42px;
+    height: 42px;
+    padding: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social img:hover{
+    opacity: 1;
+    transform: translateY(-5px) scale(1.1);
+}
+
+@media (max-width: 600px){
+    .footer-bottom{
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
